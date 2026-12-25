@@ -421,6 +421,11 @@ sections:
       url: https://github.com/naraaalt/tern-custom-background
       kind: plugin
       description: Puts a dithered picture behind the whole window, with a settings page to pick the image and how it is drawn.
+    - name: Tab Design
+      url: https://github.com/cmd8/tern-tab-design
+      kind: plugin
+      description: Gives each tab its own icon and background in the sidebar and horizontal tab bar, with a native macOS editor and Carly support.
+      screenshot: https://raw.githubusercontent.com/cmd8/tern-tab-design/main/docs/screenshots/vertical.png
   - title: Localization
     entries:
     - name: tern-zh-cn
